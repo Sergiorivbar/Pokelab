@@ -1,0 +1,908 @@
+{
+  "1": {
+    "fr": "Bulbizarre",
+    "es": "Bulbasaur",
+    "en": "Bulbasaur",
+    "ja": "フシギダネ"
+  },
+  "2": {
+    "fr": "Herbizarre",
+    "es": "Ivysaur",
+    "en": "Ivysaur",
+    "ja": "フシギソウ"
+  },
+  "3": {
+    "fr": "Florizarre",
+    "es": "Venusaur",
+    "en": "Venusaur",
+    "ja": "フシギバナ"
+  },
+  "4": {
+    "fr": "Salamèche",
+    "es": "Charmander",
+    "en": "Charmander",
+    "ja": "ヒトカゲ"
+  },
+  "5": {
+    "fr": "Reptincel",
+    "es": "Charmeleon",
+    "en": "Charmeleon",
+    "ja": "リザード"
+  },
+  "6": {
+    "fr": "Dracaufeu",
+    "es": "Charizard",
+    "en": "Charizard",
+    "ja": "リザードン"
+  },
+  "7": {
+    "fr": "Carapuce",
+    "es": "Squirtle",
+    "en": "Squirtle",
+    "ja": "ゼニガメ"
+  },
+  "8": {
+    "fr": "Carabaffe",
+    "es": "Wartortle",
+    "en": "Wartortle",
+    "ja": "カメール"
+  },
+  "9": {
+    "fr": "Tortank",
+    "es": "Blastoise",
+    "en": "Blastoise",
+    "ja": "カメックス"
+  },
+  "10": {
+    "fr": "Chenipan",
+    "es": "Caterpie",
+    "en": "Caterpie",
+    "ja": "キャタピー"
+  },
+  "11": {
+    "fr": "Chrysacier",
+    "es": "Metapod",
+    "en": "Metapod",
+    "ja": "トランセル"
+  },
+  "12": {
+    "fr": "Papilusion",
+    "es": "Butterfree",
+    "en": "Butterfree",
+    "ja": "バタフリー"
+  },
+  "13": {
+    "fr": "Aspicot",
+    "es": "Weedle",
+    "en": "Weedle",
+    "ja": "ビードル"
+  },
+  "14": {
+    "fr": "Coconfort",
+    "es": "Kakuna",
+    "en": "Kakuna",
+    "ja": "コクーン"
+  },
+  "15": {
+    "fr": "Dardargnan",
+    "es": "Beedrill",
+    "en": "Beedrill",
+    "ja": "スピアー"
+  },
+  "16": {
+    "fr": "Roucool",
+    "es": "Pidgey",
+    "en": "Pidgey",
+    "ja": "ポッポ"
+  },
+  "17": {
+    "fr": "Roucoups",
+    "es": "Pidgeotto",
+    "en": "Pidgeotto",
+    "ja": "ピジョン"
+  },
+  "18": {
+    "fr": "Roucarnage",
+    "es": "Pidgeot",
+    "en": "Pidgeot",
+    "ja": "ピジョット"
+  },
+  "19": {
+    "fr": "Rattata",
+    "es": "Rattata",
+    "en": "Rattata",
+    "ja": "コラッタ"
+  },
+  "20": {
+    "fr": "Rattatac",
+    "es": "Raticate",
+    "en": "Raticate",
+    "ja": "ラッタ"
+  },
+  "21": {
+    "fr": "Piafabec",
+    "es": "Spearow",
+    "en": "Spearow",
+    "ja": "オニスズメ"
+  },
+  "22": {
+    "fr": "Rapasdepic",
+    "es": "Fearow",
+    "en": "Fearow",
+    "ja": "オニドリル"
+  },
+  "23": {
+    "fr": "Abo",
+    "es": "Ekans",
+    "en": "Ekans",
+    "ja": "アーボ"
+  },
+  "24": {
+    "fr": "Arbok",
+    "es": "Arbok",
+    "en": "Arbok",
+    "ja": "アーボック"
+  },
+  "25": {
+    "fr": "Pikachu",
+    "es": "Pikachu",
+    "en": "Pikachu",
+    "ja": "ピカチュウ"
+  },
+  "26": {
+    "fr": "Raichu",
+    "es": "Raichu",
+    "en": "Raichu",
+    "ja": "ライチュウ"
+  },
+  "27": {
+    "fr": "Sabelette",
+    "es": "Sandshrew",
+    "en": "Sandshrew",
+    "ja": "サンド"
+  },
+  "28": {
+    "fr": "Sablaireau",
+    "es": "Sandslash",
+    "en": "Sandslash",
+    "ja": "サンドパン"
+  },
+  "29": {
+    "fr": "Nidoran♀",
+    "es": "Nidoran♀",
+    "en": "Nidoran♀",
+    "ja": "ニドラン♀"
+  },
+  "30": {
+    "fr": "Nidorina",
+    "es": "Nidorina",
+    "en": "Nidorina",
+    "ja": "ニドリーナ"
+  },
+  "31": {
+    "fr": "Nidoqueen",
+    "es": "Nidoqueen",
+    "en": "Nidoqueen",
+    "ja": "ニドクイン"
+  },
+  "32": {
+    "fr": "Nidoran♂",
+    "es": "Nidoran♂",
+    "en": "Nidoran♂",
+    "ja": "ニドラン♂"
+  },
+  "33": {
+    "fr": "Nidorino",
+    "es": "Nidorino",
+    "en": "Nidorino",
+    "ja": "ニドリーノ"
+  },
+  "34": {
+    "fr": "Nidoking",
+    "es": "Nidoking",
+    "en": "Nidoking",
+    "ja": "ニドキング"
+  },
+  "35": {
+    "fr": "Mélofée",
+    "es": "Clefairy",
+    "en": "Clefairy",
+    "ja": "ピッピ"
+  },
+  "36": {
+    "fr": "Mélodelfe",
+    "es": "Clefable",
+    "en": "Clefable",
+    "ja": "ピクシー"
+  },
+  "37": {
+    "fr": "Goupix",
+    "es": "Vulpix",
+    "en": "Vulpix",
+    "ja": "ロコン"
+  },
+  "38": {
+    "fr": "Feunard",
+    "es": "Ninetales",
+    "en": "Ninetales",
+    "ja": "キュウコン"
+  },
+  "39": {
+    "fr": "Rondoudou",
+    "es": "Jigglypuff",
+    "en": "Jigglypuff",
+    "ja": "プリン"
+  },
+  "40": {
+    "fr": "Grodoudou",
+    "es": "Wigglytuff",
+    "en": "Wigglytuff",
+    "ja": "プクリン"
+  },
+  "41": {
+    "fr": "Nosferapti",
+    "es": "Zubat",
+    "en": "Zubat",
+    "ja": "ズバット"
+  },
+  "42": {
+    "fr": "Nosferalto",
+    "es": "Golbat",
+    "en": "Golbat",
+    "ja": "ゴルバット"
+  },
+  "43": {
+    "fr": "Mystherbe",
+    "es": "Oddish",
+    "en": "Oddish",
+    "ja": "ナゾノクサ"
+  },
+  "44": {
+    "fr": "Ortide",
+    "es": "Gloom",
+    "en": "Gloom",
+    "ja": "クサイハナ"
+  },
+  "45": {
+    "fr": "Rafflesia",
+    "es": "Vileplume",
+    "en": "Vileplume",
+    "ja": "ラフレシア"
+  },
+  "46": {
+    "fr": "Paras",
+    "es": "Paras",
+    "en": "Paras",
+    "ja": "パラス"
+  },
+  "47": {
+    "fr": "Parasect",
+    "es": "Parasect",
+    "en": "Parasect",
+    "ja": "パラセクト"
+  },
+  "48": {
+    "fr": "Mimitoss",
+    "es": "Venonat",
+    "en": "Venonat",
+    "ja": "コンパン"
+  },
+  "49": {
+    "fr": "Aéromite",
+    "es": "Venomoth",
+    "en": "Venomoth",
+    "ja": "モルフォン"
+  },
+  "50": {
+    "fr": "Taupiqueur",
+    "es": "Diglett",
+    "en": "Diglett",
+    "ja": "ディグダ"
+  },
+  "51": {
+    "fr": "Triopikeur",
+    "es": "Dugtrio",
+    "en": "Dugtrio",
+    "ja": "ダグトリオ"
+  },
+  "52": {
+    "fr": "Miaouss",
+    "es": "Meowth",
+    "en": "Meowth",
+    "ja": "ニャース"
+  },
+  "53": {
+    "fr": "Persian",
+    "es": "Persian",
+    "en": "Persian",
+    "ja": "ペルシアン"
+  },
+  "54": {
+    "fr": "Psykokwak",
+    "es": "Psyduck",
+    "en": "Psyduck",
+    "ja": "コダック"
+  },
+  "55": {
+    "fr": "Akwakwak",
+    "es": "Golduck",
+    "en": "Golduck",
+    "ja": "ゴルダック"
+  },
+  "56": {
+    "fr": "Férosinge",
+    "es": "Mankey",
+    "en": "Mankey",
+    "ja": "マンキー"
+  },
+  "57": {
+    "fr": "Colossinge",
+    "es": "Primeape",
+    "en": "Primeape",
+    "ja": "オコリザル"
+  },
+  "58": {
+    "fr": "Caninos",
+    "es": "Growlithe",
+    "en": "Growlithe",
+    "ja": "ガーディ"
+  },
+  "59": {
+    "fr": "Arcanin",
+    "es": "Arcanine",
+    "en": "Arcanine",
+    "ja": "ウインディ"
+  },
+  "60": {
+    "fr": "Ptitard",
+    "es": "Poliwag",
+    "en": "Poliwag",
+    "ja": "ニョロモ"
+  },
+  "61": {
+    "fr": "Têtarte",
+    "es": "Poliwhirl",
+    "en": "Poliwhirl",
+    "ja": "ニョロゾ"
+  },
+  "62": {
+    "fr": "Tartard",
+    "es": "Poliwrath",
+    "en": "Poliwrath",
+    "ja": "ニョロボン"
+  },
+  "63": {
+    "fr": "Abra",
+    "es": "Abra",
+    "en": "Abra",
+    "ja": "ケーシィ"
+  },
+  "64": {
+    "fr": "Kadabra",
+    "es": "Kadabra",
+    "en": "Kadabra",
+    "ja": "ユンゲラー"
+  },
+  "65": {
+    "fr": "Alakazam",
+    "es": "Alakazam",
+    "en": "Alakazam",
+    "ja": "フーディン"
+  },
+  "66": {
+    "fr": "Machoc",
+    "es": "Machop",
+    "en": "Machop",
+    "ja": "ワンリキー"
+  },
+  "67": {
+    "fr": "Machopeur",
+    "es": "Machoke",
+    "en": "Machoke",
+    "ja": "ゴーリキー"
+  },
+  "68": {
+    "fr": "Mackogneur",
+    "es": "Machamp",
+    "en": "Machamp",
+    "ja": "カイリキー"
+  },
+  "69": {
+    "fr": "Chétiflor",
+    "es": "Bellsprout",
+    "en": "Bellsprout",
+    "ja": "マダツボミ"
+  },
+  "70": {
+    "fr": "Boustiflor",
+    "es": "Weepinbell",
+    "en": "Weepinbell",
+    "ja": "ウツドン"
+  },
+  "71": {
+    "fr": "Empiflor",
+    "es": "Victreebel",
+    "en": "Victreebel",
+    "ja": "ウツボット"
+  },
+  "72": {
+    "fr": "Tentacool",
+    "es": "Tentacool",
+    "en": "Tentacool",
+    "ja": "メノクラゲ"
+  },
+  "73": {
+    "fr": "Tentacruel",
+    "es": "Tentacruel",
+    "en": "Tentacruel",
+    "ja": "ドククラゲ"
+  },
+  "74": {
+    "fr": "Racaillou",
+    "es": "Geodude",
+    "en": "Geodude",
+    "ja": "イシツブテ"
+  },
+  "75": {
+    "fr": "Gravalanch",
+    "es": "Graveler",
+    "en": "Graveler",
+    "ja": "ゴローン"
+  },
+  "76": {
+    "fr": "Grolem",
+    "es": "Golem",
+    "en": "Golem",
+    "ja": "ゴローニャ"
+  },
+  "77": {
+    "fr": "Ponyta",
+    "es": "Ponyta",
+    "en": "Ponyta",
+    "ja": "ポニータ"
+  },
+  "78": {
+    "fr": "Galopa",
+    "es": "Rapidash",
+    "en": "Rapidash",
+    "ja": "ギャロップ"
+  },
+  "79": {
+    "fr": "Ramoloss",
+    "es": "Slowpoke",
+    "en": "Slowpoke",
+    "ja": "ヤドン"
+  },
+  "80": {
+    "fr": "Flagadoss",
+    "es": "Slowbro",
+    "en": "Slowbro",
+    "ja": "ヤドラン"
+  },
+  "81": {
+    "fr": "Magnéti",
+    "es": "Magnemite",
+    "en": "Magnemite",
+    "ja": "コイル"
+  },
+  "82": {
+    "fr": "Magnéton",
+    "es": "Magneton",
+    "en": "Magneton",
+    "ja": "レアコイル"
+  },
+  "83": {
+    "fr": "Canarticho",
+    "es": "Farfetch’d",
+    "en": "Farfetch’d",
+    "ja": "カモネギ"
+  },
+  "84": {
+    "fr": "Doduo",
+    "es": "Doduo",
+    "en": "Doduo",
+    "ja": "ドードー"
+  },
+  "85": {
+    "fr": "Dodrio",
+    "es": "Dodrio",
+    "en": "Dodrio",
+    "ja": "ドードリオ"
+  },
+  "86": {
+    "fr": "Otaria",
+    "es": "Seel",
+    "en": "Seel",
+    "ja": "パウワウ"
+  },
+  "87": {
+    "fr": "Lamantine",
+    "es": "Dewgong",
+    "en": "Dewgong",
+    "ja": "ジュゴン"
+  },
+  "88": {
+    "fr": "Tadmorv",
+    "es": "Grimer",
+    "en": "Grimer",
+    "ja": "ベトベター"
+  },
+  "89": {
+    "fr": "Grotadmorv",
+    "es": "Muk",
+    "en": "Muk",
+    "ja": "ベトベトン"
+  },
+  "90": {
+    "fr": "Kokiyas",
+    "es": "Shellder",
+    "en": "Shellder",
+    "ja": "シェルダー"
+  },
+  "91": {
+    "fr": "Crustabri",
+    "es": "Cloyster",
+    "en": "Cloyster",
+    "ja": "パルシェン"
+  },
+  "92": {
+    "fr": "Fantominus",
+    "es": "Gastly",
+    "en": "Gastly",
+    "ja": "ゴース"
+  },
+  "93": {
+    "fr": "Spectrum",
+    "es": "Haunter",
+    "en": "Haunter",
+    "ja": "ゴースト"
+  },
+  "94": {
+    "fr": "Ectoplasma",
+    "es": "Gengar",
+    "en": "Gengar",
+    "ja": "ゲンガー"
+  },
+  "95": {
+    "fr": "Onix",
+    "es": "Onix",
+    "en": "Onix",
+    "ja": "イワーク"
+  },
+  "96": {
+    "fr": "Soporifik",
+    "es": "Drowzee",
+    "en": "Drowzee",
+    "ja": "スリープ"
+  },
+  "97": {
+    "fr": "Hypnomade",
+    "es": "Hypno",
+    "en": "Hypno",
+    "ja": "スリーパー"
+  },
+  "98": {
+    "fr": "Krabby",
+    "es": "Krabby",
+    "en": "Krabby",
+    "ja": "クラブ"
+  },
+  "99": {
+    "fr": "Krabboss",
+    "es": "Kingler",
+    "en": "Kingler",
+    "ja": "キングラー"
+  },
+  "100": {
+    "fr": "Voltorbe",
+    "es": "Voltorb",
+    "en": "Voltorb",
+    "ja": "ビリリダマ"
+  },
+  "101": {
+    "fr": "Électrode",
+    "es": "Electrode",
+    "en": "Electrode",
+    "ja": "マルマイン"
+  },
+  "102": {
+    "fr": "Noeunoeuf",
+    "es": "Exeggcute",
+    "en": "Exeggcute",
+    "ja": "タマタマ"
+  },
+  "103": {
+    "fr": "Noadkoko",
+    "es": "Exeggutor",
+    "en": "Exeggutor",
+    "ja": "ナッシー"
+  },
+  "104": {
+    "fr": "Osselait",
+    "es": "Cubone",
+    "en": "Cubone",
+    "ja": "カラカラ"
+  },
+  "105": {
+    "fr": "Ossatueur",
+    "es": "Marowak",
+    "en": "Marowak",
+    "ja": "ガラガラ"
+  },
+  "106": {
+    "fr": "Kicklee",
+    "es": "Hitmonlee",
+    "en": "Hitmonlee",
+    "ja": "サワムラー"
+  },
+  "107": {
+    "fr": "Tygnon",
+    "es": "Hitmonchan",
+    "en": "Hitmonchan",
+    "ja": "エビワラー"
+  },
+  "108": {
+    "fr": "Excelangue",
+    "es": "Lickitung",
+    "en": "Lickitung",
+    "ja": "ベロリンガ"
+  },
+  "109": {
+    "fr": "Smogo",
+    "es": "Koffing",
+    "en": "Koffing",
+    "ja": "ドガース"
+  },
+  "110": {
+    "fr": "Smogogo",
+    "es": "Weezing",
+    "en": "Weezing",
+    "ja": "マタドガス"
+  },
+  "111": {
+    "fr": "Rhinocorne",
+    "es": "Rhyhorn",
+    "en": "Rhyhorn",
+    "ja": "サイホーン"
+  },
+  "112": {
+    "fr": "Rhinoféros",
+    "es": "Rhydon",
+    "en": "Rhydon",
+    "ja": "サイドン"
+  },
+  "113": {
+    "fr": "Leveinard",
+    "es": "Chansey",
+    "en": "Chansey",
+    "ja": "ラッキー"
+  },
+  "114": {
+    "fr": "Saquedeneu",
+    "es": "Tangela",
+    "en": "Tangela",
+    "ja": "モンジャラ"
+  },
+  "115": {
+    "fr": "Kangourex",
+    "es": "Kangaskhan",
+    "en": "Kangaskhan",
+    "ja": "ガルーラ"
+  },
+  "116": {
+    "fr": "Hypotrempe",
+    "es": "Horsea",
+    "en": "Horsea",
+    "ja": "タッツー"
+  },
+  "117": {
+    "fr": "Hypocéan",
+    "es": "Seadra",
+    "en": "Seadra",
+    "ja": "シードラ"
+  },
+  "118": {
+    "fr": "Poissirène",
+    "es": "Goldeen",
+    "en": "Goldeen",
+    "ja": "トサキント"
+  },
+  "119": {
+    "fr": "Poissoroy",
+    "es": "Seaking",
+    "en": "Seaking",
+    "ja": "アズマオウ"
+  },
+  "120": {
+    "fr": "Stari",
+    "es": "Staryu",
+    "en": "Staryu",
+    "ja": "ヒトデマン"
+  },
+  "121": {
+    "fr": "Staross",
+    "es": "Starmie",
+    "en": "Starmie",
+    "ja": "スターミー"
+  },
+  "122": {
+    "fr": "M. Mime",
+    "es": "Mr. Mime",
+    "en": "Mr. Mime",
+    "ja": "バリヤード"
+  },
+  "123": {
+    "fr": "Insécateur",
+    "es": "Scyther",
+    "en": "Scyther",
+    "ja": "ストライク"
+  },
+  "124": {
+    "fr": "Lippoutou",
+    "es": "Jynx",
+    "en": "Jynx",
+    "ja": "ルージュラ"
+  },
+  "125": {
+    "fr": "Élektek",
+    "es": "Electabuzz",
+    "en": "Electabuzz",
+    "ja": "エレブー"
+  },
+  "126": {
+    "fr": "Magmar",
+    "es": "Magmar",
+    "en": "Magmar",
+    "ja": "ブーバー"
+  },
+  "127": {
+    "fr": "Scarabrute",
+    "es": "Pinsir",
+    "en": "Pinsir",
+    "ja": "カイロス"
+  },
+  "128": {
+    "fr": "Tauros",
+    "es": "Tauros",
+    "en": "Tauros",
+    "ja": "ケンタロス"
+  },
+  "129": {
+    "fr": "Magicarpe",
+    "es": "Magikarp",
+    "en": "Magikarp",
+    "ja": "コイキング"
+  },
+  "130": {
+    "fr": "Léviator",
+    "es": "Gyarados",
+    "en": "Gyarados",
+    "ja": "ギャラドス"
+  },
+  "131": {
+    "fr": "Lokhlass",
+    "es": "Lapras",
+    "en": "Lapras",
+    "ja": "ラプラス"
+  },
+  "132": {
+    "fr": "Métamorph",
+    "es": "Ditto",
+    "en": "Ditto",
+    "ja": "メタモン"
+  },
+  "133": {
+    "fr": "Évoli",
+    "es": "Eevee",
+    "en": "Eevee",
+    "ja": "イーブイ"
+  },
+  "134": {
+    "fr": "Aquali",
+    "es": "Vaporeon",
+    "en": "Vaporeon",
+    "ja": "シャワーズ"
+  },
+  "135": {
+    "fr": "Voltali",
+    "es": "Jolteon",
+    "en": "Jolteon",
+    "ja": "サンダース"
+  },
+  "136": {
+    "fr": "Pyroli",
+    "es": "Flareon",
+    "en": "Flareon",
+    "ja": "ブースター"
+  },
+  "137": {
+    "fr": "Porygon",
+    "es": "Porygon",
+    "en": "Porygon",
+    "ja": "ポリゴン"
+  },
+  "138": {
+    "fr": "Amonita",
+    "es": "Omanyte",
+    "en": "Omanyte",
+    "ja": "オムナイト"
+  },
+  "139": {
+    "fr": "Amonistar",
+    "es": "Omastar",
+    "en": "Omastar",
+    "ja": "オムスター"
+  },
+  "140": {
+    "fr": "Kabuto",
+    "es": "Kabuto",
+    "en": "Kabuto",
+    "ja": "カブト"
+  },
+  "141": {
+    "fr": "Kabutops",
+    "es": "Kabutops",
+    "en": "Kabutops",
+    "ja": "カブトプス"
+  },
+  "142": {
+    "fr": "Ptéra",
+    "es": "Aerodactyl",
+    "en": "Aerodactyl",
+    "ja": "プテラ"
+  },
+  "143": {
+    "fr": "Ronflex",
+    "es": "Snorlax",
+    "en": "Snorlax",
+    "ja": "カビゴン"
+  },
+  "144": {
+    "fr": "Artikodin",
+    "es": "Articuno",
+    "en": "Articuno",
+    "ja": "フリーザー"
+  },
+  "145": {
+    "fr": "Électhor",
+    "es": "Zapdos",
+    "en": "Zapdos",
+    "ja": "サンダー"
+  },
+  "146": {
+    "fr": "Sulfura",
+    "es": "Moltres",
+    "en": "Moltres",
+    "ja": "ファイヤー"
+  },
+  "147": {
+    "fr": "Minidraco",
+    "es": "Dratini",
+    "en": "Dratini",
+    "ja": "ミニリュウ"
+  },
+  "148": {
+    "fr": "Draco",
+    "es": "Dragonair",
+    "en": "Dragonair",
+    "ja": "ハクリュー"
+  },
+  "149": {
+    "fr": "Dracolosse",
+    "es": "Dragonite",
+    "en": "Dragonite",
+    "ja": "カイリュー"
+  },
+  "150": {
+    "fr": "Mewtwo",
+    "es": "Mewtwo",
+    "en": "Mewtwo",
+    "ja": "ミュウツー"
+  },
+  "151": {
+    "fr": "Mew",
+    "es": "Mew",
+    "en": "Mew",
+    "ja": "ミュウ"
+  }
+}

@@ -1,0 +1,1 @@
+ALTER TABLE team ADD COLUMN format VARCHAR(50);

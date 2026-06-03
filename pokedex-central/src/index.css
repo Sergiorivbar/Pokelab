@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 25% 94%;
+    --foreground: 220 20% 14%;
+
+    --card: 210 25% 97%;
+    --card-foreground: 220 20% 14%;
+
+    --popover: 210 25% 97%;
+    --popover-foreground: 220 20% 14%;
+
+    --primary: 217.2 91.2% 59.8%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 14% 20%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 14% 93%;
+    --muted-foreground: 220 10% 46%;
+
+    --accent: 199 89% 48%;
+    --accent-foreground: 220 20% 14%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 14% 89%;
+    --input: 220 14% 89%;
+    --ring: 0 72% 51%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* Visual direction from ZIP */
+    /* Visual direction from ZIP */
+    --pokeball-red: 217.2 91.2% 59.8%;
+    --pokeball-dark: 220 20% 14%;
+    --pokeball-yellow: 45 97% 54%;
+    --pokeball-light: 0 0% 97%;
+    --gradient-hero: linear-gradient(135deg, hsl(217.2 91.2% 59.8%) 0%, hsl(270 100% 60%) 100%);
+    --shadow-card: 0 4px 20px -4px hsl(220 20% 14% / 0.08);
+    --shadow-card-hover: 0 12px 32px -8px hsl(217.2 91.2% 59.8% / 0.15);
+    --shadow-hero: 0 20px 60px -15px hsl(217.2 91.2% 59.8% / 0.3);
+
+    /* Pokemon type colors - vibrant */
+    --type-normal: 40 20% 60%;
+    --type-fire: 15 95% 55%;
+    --type-water: 215 90% 55%;
+    --type-electric: 48 100% 55%;
+    --type-grass: 120 65% 45%;
+    --type-ice: 195 80% 65%;
+    --type-fighting: 2 75% 50%;
+    --type-poison: 280 65% 55%;
+    --type-ground: 35 55% 52%;
+    --type-flying: 240 60% 72%;
+    --type-psychic: 340 85% 60%;
+    --type-bug: 80 70% 42%;
+    --type-rock: 45 40% 45%;
+    --type-ghost: 265 45% 50%;
+    --type-dragon: 260 85% 58%;
+    --type-dark: 0 0% 32%;
+    --type-steel: 220 15% 62%;
+    --type-fairy: 330 60% 68%;
+
+    --champion: 48 100% 55%;
+
+    /* Accent gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(217.2 91.2% 59.8%), hsl(270 100% 60%));
+    --gradient-fire: linear-gradient(135deg, hsl(15 95% 55%), hsl(48 100% 55%));
+    --gradient-water: linear-gradient(135deg, hsl(215 90% 55%), hsl(195 80% 65%));
+    --gradient-grass: linear-gradient(135deg, hsl(120 65% 45%), hsl(80 70% 50%));
+    --gradient-electric: linear-gradient(135deg, hsl(48 100% 55%), hsl(35 95% 60%));
+
+    /* Fonts */
+    --font-display: 'Space Grotesk', sans-serif;
+    --font-body: 'Outfit', sans-serif;
+  }
+
+  .dark {
+    --background: 220 20% 10%;
+    --foreground: 0 0% 95%;
+    --card: 220 20% 14%;
+    --card-foreground: 0 0% 95%;
+    --popover: 220 20% 14%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 217.2 91.2% 59.8%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 14% 25%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 220 14% 20%;
+    --muted-foreground: 220 10% 60%;
+    --accent: 199 89% 48%;
+    --accent-foreground: 220 20% 14%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 220 14% 22%;
+    --input: 220 14% 22%;
+    --ring: 0 72% 55%;
+
+    --sidebar-background: 220 22% 8%;
+    --sidebar-foreground: 220 12% 72%;
+    --sidebar-primary: 0 72% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 16% 14%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 220 16% 18%;
+    --sidebar-ring: 0 72% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--background));
+  }
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--muted-foreground));
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  .gradient-text {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .text-gradient-hero {
+    background: linear-gradient(135deg, hsl(0 72% 51%), hsl(45 97% 54%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-card-hover {
+    box-shadow: var(--shadow-card-hover);
+  }
+  .pokeball-divider {
+    position: relative;
+  }
+  .pokeball-divider::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -12px;
+    transform: translateX(-50%);
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 3px solid hsl(220 20% 14%);
+    background: hsl(0 0% 100%);
+  }
+  .bg-300\% {
+    background-size: 300% 300%;
+  }
+  @keyframes gradient-xy {
+    0%, 100% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+  }
+  .animate-gradient {
+    animation: gradient-xy 8s ease infinite;
+  }
+}

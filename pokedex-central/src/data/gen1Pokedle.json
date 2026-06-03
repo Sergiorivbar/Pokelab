@@ -1,0 +1,1512 @@
+[
+  {
+    "id": 1,
+    "name": "bulbasaur",
+    "type1": "grass",
+    "type2": "poison",
+    "color": "green",
+    "stage": 1,
+    "height": 0.7,
+    "weight": 6.9
+  },
+  {
+    "id": 2,
+    "name": "ivysaur",
+    "type1": "grass",
+    "type2": "poison",
+    "color": "green",
+    "stage": 2,
+    "height": 1,
+    "weight": 13
+  },
+  {
+    "id": 3,
+    "name": "venusaur",
+    "type1": "grass",
+    "type2": "poison",
+    "color": "green",
+    "stage": 3,
+    "height": 2,
+    "weight": 100
+  },
+  {
+    "id": 4,
+    "name": "charmander",
+    "type1": "fire",
+    "type2": null,
+    "color": "red",
+    "stage": 1,
+    "height": 0.6,
+    "weight": 8.5
+  },
+  {
+    "id": 5,
+    "name": "charmeleon",
+    "type1": "fire",
+    "type2": null,
+    "color": "red",
+    "stage": 2,
+    "height": 1.1,
+    "weight": 19
+  },
+  {
+    "id": 6,
+    "name": "charizard",
+    "type1": "fire",
+    "type2": "flying",
+    "color": "red",
+    "stage": 3,
+    "height": 1.7,
+    "weight": 90.5
+  },
+  {
+    "id": 7,
+    "name": "squirtle",
+    "type1": "water",
+    "type2": null,
+    "color": "blue",
+    "stage": 1,
+    "height": 0.5,
+    "weight": 9
+  },
+  {
+    "id": 8,
+    "name": "wartortle",
+    "type1": "water",
+    "type2": null,
+    "color": "blue",
+    "stage": 2,
+    "height": 1,
+    "weight": 22.5
+  },
+  {
+    "id": 9,
+    "name": "blastoise",
+    "type1": "water",
+    "type2": null,
+    "color": "blue",
+    "stage": 3,
+    "height": 1.6,
+    "weight": 85.5
+  },
+  {
+    "id": 10,
+    "name": "caterpie",
+    "type1": "bug",
+    "type2": null,
+    "color": "green",
+    "stage": 1,
+    "height": 0.3,
+    "weight": 2.9
+  },
+  {
+    "id": 11,
+    "name": "metapod",
+    "type1": "bug",
+    "type2": null,
+    "color": "green",
+    "stage": 2,
+    "height": 0.7,
+    "weight": 9.9
+  },
+  {
+    "id": 12,
+    "name": "butterfree",
+    "type1": "bug",
+    "type2": "flying",
+    "color": "white",
+    "stage": 3,
+    "height": 1.1,
+    "weight": 32
+  },
+  {
+    "id": 13,
+    "name": "weedle",
+    "type1": "bug",
+    "type2": "poison",
+    "color": "brown",
+    "stage": 1,
+    "height": 0.3,
+    "weight": 3.2
+  },
+  {
+    "id": 14,
+    "name": "kakuna",
+    "type1": "bug",
+    "type2": "poison",
+    "color": "yellow",
+    "stage": 2,
+    "height": 0.6,
+    "weight": 10
+  },
+  {
+    "id": 15,
+    "name": "beedrill",
+    "type1": "bug",
+    "type2": "poison",
+    "color": "yellow",
+    "stage": 3,
+    "height": 1,
+    "weight": 29.5
+  },
+  {
+    "id": 16,
+    "name": "pidgey",
+    "type1": "normal",
+    "type2": "flying",
+    "color": "brown",
+    "stage": 1,
+    "height": 0.3,
+    "weight": 1.8
+  },
+  {
+    "id": 17,
+    "name": "pidgeotto",
+    "type1": "normal",
+    "type2": "flying",
+    "color": "brown",
+    "stage": 2,
+    "height": 1.1,
+    "weight": 30
+  },
+  {
+    "id": 18,
+    "name": "pidgeot",
+    "type1": "normal",
+    "type2": "flying",
+    "color": "brown",
+    "stage": 3,
+    "height": 1.5,
+    "weight": 39.5
+  },
+  {
+    "id": 19,
+    "name": "rattata",
+    "type1": "normal",
+    "type2": null,
+    "color": "purple",
+    "stage": 1,
+    "height": 0.3,
+    "weight": 3.5
+  },
+  {
+    "id": 20,
+    "name": "raticate",
+    "type1": "normal",
+    "type2": null,
+    "color": "brown",
+    "stage": 2,
+    "height": 0.7,
+    "weight": 18.5
+  },
+  {
+    "id": 21,
+    "name": "spearow",
+    "type1": "normal",
+    "type2": "flying",
+    "color": "brown",
+    "stage": 1,
+    "height": 0.3,
+    "weight": 2
+  },
+  {
+    "id": 22,
+    "name": "fearow",
+    "type1": "normal",
+    "type2": "flying",
+    "color": "brown",
+    "stage": 2,
+    "height": 1.2,
+    "weight": 38
+  },
+  {
+    "id": 23,
+    "name": "ekans",
+    "type1": "poison",
+    "type2": null,
+    "color": "purple",
+    "stage": 1,
+    "height": 2,
+    "weight": 6.9
+  },
+  {
+    "id": 24,
+    "name": "arbok",
+    "type1": "poison",
+    "type2": null,
+    "color": "purple",
+    "stage": 2,
+    "height": 3.5,
+    "weight": 65
+  },
+  {
+    "id": 25,
+    "name": "pikachu",
+    "type1": "electric",
+    "type2": null,
+    "color": "yellow",
+    "stage": 1,
+    "height": 0.4,
+    "weight": 6
+  },
+  {
+    "id": 26,
+    "name": "raichu",
+    "type1": "electric",
+    "type2": null,
+    "color": "yellow",
+    "stage": 2,
+    "height": 0.8,
+    "weight": 30
+  },
+  {
+    "id": 27,
+    "name": "sandshrew",
+    "type1": "ground",
+    "type2": null,
+    "color": "yellow",
+    "stage": 1,
+    "height": 0.6,
+    "weight": 12
+  },
+  {
+    "id": 28,
+    "name": "sandslash",
+    "type1": "ground",
+    "type2": null,
+    "color": "yellow",
+    "stage": 2,
+    "height": 1,
+    "weight": 29.5
+  },
+  {
+    "id": 29,
+    "name": "nidoran-f",
+    "type1": "poison",
+    "type2": null,
+    "color": "blue",
+    "stage": 1,
+    "height": 0.4,
+    "weight": 7
+  },
+  {
+    "id": 30,
+    "name": "nidorina",
+    "type1": "poison",
+    "type2": null,
+    "color": "blue",
+    "stage": 2,
+    "height": 0.8,
+    "weight": 20
+  },
+  {
+    "id": 31,
+    "name": "nidoqueen",
+    "type1": "poison",
+    "type2": "ground",
+    "color": "blue",
+    "stage": 3,
+    "height": 1.3,
+    "weight": 60
+  },
+  {
+    "id": 32,
+    "name": "nidoran-m",
+    "type1": "poison",
+    "type2": null,
+    "color": "purple",
+    "stage": 1,
+    "height": 0.5,
+    "weight": 9
+  },
+  {
+    "id": 33,
+    "name": "nidorino",
+    "type1": "poison",
+    "type2": null,
+    "color": "purple",
+    "stage": 2,
+    "height": 0.9,
+    "weight": 19.5
+  },
+  {
+    "id": 34,
+    "name": "nidoking",
+    "type1": "poison",
+    "type2": "ground",
+    "color": "purple",
+    "stage": 3,
+    "height": 1.4,
+    "weight": 62
+  },
+  {
+    "id": 35,
+    "name": "clefairy",
+    "type1": "normal",
+    "type2": null,
+    "color": "pink",
+    "stage": 1,
+    "height": 0.6,
+    "weight": 7.5
+  },
+  {
+    "id": 36,
+    "name": "clefable",
+    "type1": "normal",
+    "type2": null,
+    "color": "pink",
+    "stage": 2,
+    "height": 1.3,
+    "weight": 40
+  },
+  {
+    "id": 37,
+    "name": "vulpix",
+    "type1": "fire",
+    "type2": null,
+    "color": "brown",
+    "stage": 1,
+    "height": 0.6,
+    "weight": 9.9
+  },
+  {
+    "id": 38,
+    "name": "ninetales",
+    "type1": "fire",
+    "type2": null,
+    "color": "yellow",
+    "stage": 2,
+    "height": 1.1,
+    "weight": 19.9
+  },
+  {
+    "id": 39,
+    "name": "jigglypuff",
+    "type1": "normal",
+    "type2": null,
+    "color": "pink",
+    "stage": 1,
+    "height": 0.5,
+    "weight": 5.5
+  },
+  {
+    "id": 40,
+    "name": "wigglytuff",
+    "type1": "normal",
+    "type2": null,
+    "color": "pink",
+    "stage": 2,
+    "height": 1,
+    "weight": 12
+  },
+  {
+    "id": 41,
+    "name": "zubat",
+    "type1": "poison",
+    "type2": "flying",
+    "color": "purple",
+    "stage": 1,
+    "height": 0.8,
+    "weight": 7.5
+  },
+  {
+    "id": 42,
+    "name": "golbat",
+    "type1": "poison",
+    "type2": "flying",
+    "color": "purple",
+    "stage": 2,
+    "height": 1.6,
+    "weight": 55
+  },
+  {
+    "id": 43,
+    "name": "oddish",
+    "type1": "grass",
+    "type2": "poison",
+    "color": "blue",
+    "stage": 1,
+    "height": 0.5,
+    "weight": 5.4
+  },
+  {
+    "id": 44,
+    "name": "gloom",
+    "type1": "grass",
+    "type2": "poison",
+    "color": "blue",
+    "stage": 2,
+    "height": 0.8,
+    "weight": 8.6
+  },
+  {
+    "id": 45,
+    "name": "vileplume",
+    "type1": "grass",
+    "type2": "poison",
+    "color": "red",
+    "stage": 3,
+    "height": 1.2,
+    "weight": 18.6
+  },
+  {
+    "id": 46,
+    "name": "paras",
+    "type1": "bug",
+    "type2": "grass",
+    "color": "red",
+    "stage": 1,
+    "height": 0.3,
+    "weight": 5.4
+  },
+  {
+    "id": 47,
+    "name": "parasect",
+    "type1": "bug",
+    "type2": "grass",
+    "color": "red",
+    "stage": 2,
+    "height": 1,
+    "weight": 29.5
+  },
+  {
+    "id": 48,
+    "name": "venonat",
+    "type1": "bug",
+    "type2": "poison",
+    "color": "purple",
+    "stage": 1,
+    "height": 1,
+    "weight": 30
+  },
+  {
+    "id": 49,
+    "name": "venomoth",
+    "type1": "bug",
+    "type2": "poison",
+    "color": "purple",
+    "stage": 2,
+    "height": 1.5,
+    "weight": 12.5
+  },
+  {
+    "id": 50,
+    "name": "diglett",
+    "type1": "ground",
+    "type2": null,
+    "color": "brown",
+    "stage": 1,
+    "height": 0.2,
+    "weight": 0.8
+  },
+  {
+    "id": 51,
+    "name": "dugtrio",
+    "type1": "ground",
+    "type2": null,
+    "color": "brown",
+    "stage": 2,
+    "height": 0.7,
+    "weight": 33.3
+  },
+  {
+    "id": 52,
+    "name": "meowth",
+    "type1": "normal",
+    "type2": null,
+    "color": "yellow",
+    "stage": 1,
+    "height": 0.4,
+    "weight": 4.2
+  },
+  {
+    "id": 53,
+    "name": "persian",
+    "type1": "normal",
+    "type2": null,
+    "color": "yellow",
+    "stage": 2,
+    "height": 1,
+    "weight": 32
+  },
+  {
+    "id": 54,
+    "name": "psyduck",
+    "type1": "water",
+    "type2": null,
+    "color": "yellow",
+    "stage": 1,
+    "height": 0.8,
+    "weight": 19.6
+  },
+  {
+    "id": 55,
+    "name": "golduck",
+    "type1": "water",
+    "type2": null,
+    "color": "blue",
+    "stage": 2,
+    "height": 1.7,
+    "weight": 76.6
+  },
+  {
+    "id": 56,
+    "name": "mankey",
+    "type1": "fighting",
+    "type2": null,
+    "color": "brown",
+    "stage": 1,
+    "height": 0.5,
+    "weight": 28
+  },
+  {
+    "id": 57,
+    "name": "primeape",
+    "type1": "fighting",
+    "type2": null,
+    "color": "brown",
+    "stage": 2,
+    "height": 1,
+    "weight": 32
+  },
+  {
+    "id": 58,
+    "name": "growlithe",
+    "type1": "fire",
+    "type2": null,
+    "color": "brown",
+    "stage": 1,
+    "height": 0.7,
+    "weight": 19
+  },
+  {
+    "id": 59,
+    "name": "arcanine",
+    "type1": "fire",
+    "type2": null,
+    "color": "brown",
+    "stage": 2,
+    "height": 1.9,
+    "weight": 155
+  },
+  {
+    "id": 60,
+    "name": "poliwag",
+    "type1": "water",
+    "type2": null,
+    "color": "blue",
+    "stage": 1,
+    "height": 0.6,
+    "weight": 12.4
+  },
+  {
+    "id": 61,
+    "name": "poliwhirl",
+    "type1": "water",
+    "type2": null,
+    "color": "blue",
+    "stage": 2,
+    "height": 1,
+    "weight": 20
+  },
+  {
+    "id": 62,
+    "name": "poliwrath",
+    "type1": "water",
+    "type2": "fighting",
+    "color": "blue",
+    "stage": 3,
+    "height": 1.3,
+    "weight": 54
+  },
+  {
+    "id": 63,
+    "name": "abra",
+    "type1": "psychic",
+    "type2": null,
+    "color": "brown",
+    "stage": 1,
+    "height": 0.9,
+    "weight": 19.5
+  },
+  {
+    "id": 64,
+    "name": "kadabra",
+    "type1": "psychic",
+    "type2": null,
+    "color": "brown",
+    "stage": 2,
+    "height": 1.3,
+    "weight": 56.5
+  },
+  {
+    "id": 65,
+    "name": "alakazam",
+    "type1": "psychic",
+    "type2": null,
+    "color": "brown",
+    "stage": 3,
+    "height": 1.5,
+    "weight": 48
+  },
+  {
+    "id": 66,
+    "name": "machop",
+    "type1": "fighting",
+    "type2": null,
+    "color": "gray",
+    "stage": 1,
+    "height": 0.8,
+    "weight": 19.5
+  },
+  {
+    "id": 67,
+    "name": "machoke",
+    "type1": "fighting",
+    "type2": null,
+    "color": "gray",
+    "stage": 2,
+    "height": 1.5,
+    "weight": 70.5
+  },
+  {
+    "id": 68,
+    "name": "machamp",
+    "type1": "fighting",
+    "type2": null,
+    "color": "gray",
+    "stage": 3,
+    "height": 1.6,
+    "weight": 130
+  },
+  {
+    "id": 69,
+    "name": "bellsprout",
+    "type1": "grass",
+    "type2": "poison",
+    "color": "green",
+    "stage": 1,
+    "height": 0.7,
+    "weight": 4
+  },
+  {
+    "id": 70,
+    "name": "weepinbell",
+    "type1": "grass",
+    "type2": "poison",
+    "color": "green",
+    "stage": 2,
+    "height": 1,
+    "weight": 6.4
+  },
+  {
+    "id": 71,
+    "name": "victreebel",
+    "type1": "grass",
+    "type2": "poison",
+    "color": "green",
+    "stage": 3,
+    "height": 1.7,
+    "weight": 15.5
+  },
+  {
+    "id": 72,
+    "name": "tentacool",
+    "type1": "water",
+    "type2": "poison",
+    "color": "blue",
+    "stage": 1,
+    "height": 0.9,
+    "weight": 45.5
+  },
+  {
+    "id": 73,
+    "name": "tentacruel",
+    "type1": "water",
+    "type2": "poison",
+    "color": "blue",
+    "stage": 2,
+    "height": 1.6,
+    "weight": 55
+  },
+  {
+    "id": 74,
+    "name": "geodude",
+    "type1": "rock",
+    "type2": "ground",
+    "color": "gray",
+    "stage": 1,
+    "height": 0.4,
+    "weight": 20
+  },
+  {
+    "id": 75,
+    "name": "graveler",
+    "type1": "rock",
+    "type2": "ground",
+    "color": "gray",
+    "stage": 2,
+    "height": 1,
+    "weight": 105
+  },
+  {
+    "id": 76,
+    "name": "golem",
+    "type1": "rock",
+    "type2": "ground",
+    "color": "gray",
+    "stage": 3,
+    "height": 1.4,
+    "weight": 300
+  },
+  {
+    "id": 77,
+    "name": "ponyta",
+    "type1": "fire",
+    "type2": null,
+    "color": "yellow",
+    "stage": 1,
+    "height": 1,
+    "weight": 30
+  },
+  {
+    "id": 78,
+    "name": "rapidash",
+    "type1": "fire",
+    "type2": null,
+    "color": "yellow",
+    "stage": 2,
+    "height": 1.7,
+    "weight": 95
+  },
+  {
+    "id": 79,
+    "name": "slowpoke",
+    "type1": "water",
+    "type2": "psychic",
+    "color": "pink",
+    "stage": 1,
+    "height": 1.2,
+    "weight": 36
+  },
+  {
+    "id": 80,
+    "name": "slowbro",
+    "type1": "water",
+    "type2": "psychic",
+    "color": "pink",
+    "stage": 2,
+    "height": 1.6,
+    "weight": 78.5
+  },
+  {
+    "id": 81,
+    "name": "magnemite",
+    "type1": "electric",
+    "type2": "steel",
+    "color": "gray",
+    "stage": 1,
+    "height": 0.3,
+    "weight": 6
+  },
+  {
+    "id": 82,
+    "name": "magneton",
+    "type1": "electric",
+    "type2": "steel",
+    "color": "gray",
+    "stage": 2,
+    "height": 1,
+    "weight": 60
+  },
+  {
+    "id": 83,
+    "name": "farfetchd",
+    "type1": "normal",
+    "type2": "flying",
+    "color": "brown",
+    "stage": 1,
+    "height": 0.8,
+    "weight": 15
+  },
+  {
+    "id": 84,
+    "name": "doduo",
+    "type1": "normal",
+    "type2": "flying",
+    "color": "brown",
+    "stage": 1,
+    "height": 1.4,
+    "weight": 39.2
+  },
+  {
+    "id": 85,
+    "name": "dodrio",
+    "type1": "normal",
+    "type2": "flying",
+    "color": "brown",
+    "stage": 2,
+    "height": 1.8,
+    "weight": 85.2
+  },
+  {
+    "id": 86,
+    "name": "seel",
+    "type1": "water",
+    "type2": null,
+    "color": "white",
+    "stage": 1,
+    "height": 1.1,
+    "weight": 90
+  },
+  {
+    "id": 87,
+    "name": "dewgong",
+    "type1": "water",
+    "type2": "ice",
+    "color": "white",
+    "stage": 2,
+    "height": 1.7,
+    "weight": 120
+  },
+  {
+    "id": 88,
+    "name": "grimer",
+    "type1": "poison",
+    "type2": null,
+    "color": "purple",
+    "stage": 1,
+    "height": 0.9,
+    "weight": 30
+  },
+  {
+    "id": 89,
+    "name": "muk",
+    "type1": "poison",
+    "type2": null,
+    "color": "purple",
+    "stage": 2,
+    "height": 1.2,
+    "weight": 30
+  },
+  {
+    "id": 90,
+    "name": "shellder",
+    "type1": "water",
+    "type2": null,
+    "color": "purple",
+    "stage": 1,
+    "height": 0.3,
+    "weight": 4
+  },
+  {
+    "id": 91,
+    "name": "cloyster",
+    "type1": "water",
+    "type2": "ice",
+    "color": "purple",
+    "stage": 2,
+    "height": 1.5,
+    "weight": 132.5
+  },
+  {
+    "id": 92,
+    "name": "gastly",
+    "type1": "ghost",
+    "type2": "poison",
+    "color": "purple",
+    "stage": 1,
+    "height": 1.3,
+    "weight": 0.1
+  },
+  {
+    "id": 93,
+    "name": "haunter",
+    "type1": "ghost",
+    "type2": "poison",
+    "color": "purple",
+    "stage": 2,
+    "height": 1.6,
+    "weight": 0.1
+  },
+  {
+    "id": 94,
+    "name": "gengar",
+    "type1": "ghost",
+    "type2": "poison",
+    "color": "purple",
+    "stage": 3,
+    "height": 1.5,
+    "weight": 40.5
+  },
+  {
+    "id": 95,
+    "name": "onix",
+    "type1": "rock",
+    "type2": "ground",
+    "color": "gray",
+    "stage": 1,
+    "height": 8.8,
+    "weight": 210
+  },
+  {
+    "id": 96,
+    "name": "drowzee",
+    "type1": "psychic",
+    "type2": null,
+    "color": "yellow",
+    "stage": 1,
+    "height": 1,
+    "weight": 32.4
+  },
+  {
+    "id": 97,
+    "name": "hypno",
+    "type1": "psychic",
+    "type2": null,
+    "color": "yellow",
+    "stage": 2,
+    "height": 1.6,
+    "weight": 75.6
+  },
+  {
+    "id": 98,
+    "name": "krabby",
+    "type1": "water",
+    "type2": null,
+    "color": "red",
+    "stage": 1,
+    "height": 0.4,
+    "weight": 6.5
+  },
+  {
+    "id": 99,
+    "name": "kingler",
+    "type1": "water",
+    "type2": null,
+    "color": "red",
+    "stage": 2,
+    "height": 1.3,
+    "weight": 60
+  },
+  {
+    "id": 100,
+    "name": "voltorb",
+    "type1": "electric",
+    "type2": null,
+    "color": "red",
+    "stage": 1,
+    "height": 0.5,
+    "weight": 10.4
+  },
+  {
+    "id": 101,
+    "name": "electrode",
+    "type1": "electric",
+    "type2": null,
+    "color": "red",
+    "stage": 2,
+    "height": 1.2,
+    "weight": 66.6
+  },
+  {
+    "id": 102,
+    "name": "exeggcute",
+    "type1": "grass",
+    "type2": "psychic",
+    "color": "pink",
+    "stage": 1,
+    "height": 0.4,
+    "weight": 2.5
+  },
+  {
+    "id": 103,
+    "name": "exeggutor",
+    "type1": "grass",
+    "type2": "psychic",
+    "color": "yellow",
+    "stage": 2,
+    "height": 2,
+    "weight": 120
+  },
+  {
+    "id": 104,
+    "name": "cubone",
+    "type1": "ground",
+    "type2": null,
+    "color": "brown",
+    "stage": 1,
+    "height": 0.4,
+    "weight": 6.5
+  },
+  {
+    "id": 105,
+    "name": "marowak",
+    "type1": "ground",
+    "type2": null,
+    "color": "brown",
+    "stage": 2,
+    "height": 1,
+    "weight": 45
+  },
+  {
+    "id": 106,
+    "name": "hitmonlee",
+    "type1": "fighting",
+    "type2": null,
+    "color": "brown",
+    "stage": 1,
+    "height": 1.5,
+    "weight": 49.8
+  },
+  {
+    "id": 107,
+    "name": "hitmonchan",
+    "type1": "fighting",
+    "type2": null,
+    "color": "brown",
+    "stage": 1,
+    "height": 1.4,
+    "weight": 50.2
+  },
+  {
+    "id": 108,
+    "name": "lickitung",
+    "type1": "normal",
+    "type2": null,
+    "color": "pink",
+    "stage": 1,
+    "height": 1.2,
+    "weight": 65.5
+  },
+  {
+    "id": 109,
+    "name": "koffing",
+    "type1": "poison",
+    "type2": null,
+    "color": "purple",
+    "stage": 1,
+    "height": 0.6,
+    "weight": 1
+  },
+  {
+    "id": 110,
+    "name": "weezing",
+    "type1": "poison",
+    "type2": null,
+    "color": "purple",
+    "stage": 2,
+    "height": 1.2,
+    "weight": 9.5
+  },
+  {
+    "id": 111,
+    "name": "rhyhorn",
+    "type1": "ground",
+    "type2": "rock",
+    "color": "gray",
+    "stage": 1,
+    "height": 1,
+    "weight": 115
+  },
+  {
+    "id": 112,
+    "name": "rhydon",
+    "type1": "ground",
+    "type2": "rock",
+    "color": "gray",
+    "stage": 2,
+    "height": 1.9,
+    "weight": 120
+  },
+  {
+    "id": 113,
+    "name": "chansey",
+    "type1": "normal",
+    "type2": null,
+    "color": "pink",
+    "stage": 1,
+    "height": 1.1,
+    "weight": 34.6
+  },
+  {
+    "id": 114,
+    "name": "tangela",
+    "type1": "grass",
+    "type2": null,
+    "color": "blue",
+    "stage": 1,
+    "height": 1,
+    "weight": 35
+  },
+  {
+    "id": 115,
+    "name": "kangaskhan",
+    "type1": "normal",
+    "type2": null,
+    "color": "brown",
+    "stage": 1,
+    "height": 2.2,
+    "weight": 80
+  },
+  {
+    "id": 116,
+    "name": "horsea",
+    "type1": "water",
+    "type2": null,
+    "color": "blue",
+    "stage": 1,
+    "height": 0.4,
+    "weight": 8
+  },
+  {
+    "id": 117,
+    "name": "seadra",
+    "type1": "water",
+    "type2": null,
+    "color": "blue",
+    "stage": 2,
+    "height": 1.2,
+    "weight": 25
+  },
+  {
+    "id": 118,
+    "name": "goldeen",
+    "type1": "water",
+    "type2": null,
+    "color": "red",
+    "stage": 1,
+    "height": 0.6,
+    "weight": 15
+  },
+  {
+    "id": 119,
+    "name": "seaking",
+    "type1": "water",
+    "type2": null,
+    "color": "red",
+    "stage": 2,
+    "height": 1.3,
+    "weight": 39
+  },
+  {
+    "id": 120,
+    "name": "staryu",
+    "type1": "water",
+    "type2": null,
+    "color": "brown",
+    "stage": 1,
+    "height": 0.8,
+    "weight": 34.5
+  },
+  {
+    "id": 121,
+    "name": "starmie",
+    "type1": "water",
+    "type2": "psychic",
+    "color": "purple",
+    "stage": 2,
+    "height": 1.1,
+    "weight": 80
+  },
+  {
+    "id": 122,
+    "name": "mr-mime",
+    "type1": "psychic",
+    "type2": null,
+    "color": "pink",
+    "stage": 1,
+    "height": 1.3,
+    "weight": 54.5
+  },
+  {
+    "id": 123,
+    "name": "scyther",
+    "type1": "bug",
+    "type2": "flying",
+    "color": "green",
+    "stage": 1,
+    "height": 1.5,
+    "weight": 56
+  },
+  {
+    "id": 124,
+    "name": "jynx",
+    "type1": "ice",
+    "type2": "psychic",
+    "color": "red",
+    "stage": 1,
+    "height": 1.4,
+    "weight": 40.6
+  },
+  {
+    "id": 125,
+    "name": "electabuzz",
+    "type1": "electric",
+    "type2": null,
+    "color": "yellow",
+    "stage": 1,
+    "height": 1.1,
+    "weight": 30
+  },
+  {
+    "id": 126,
+    "name": "magmar",
+    "type1": "fire",
+    "type2": null,
+    "color": "red",
+    "stage": 1,
+    "height": 1.3,
+    "weight": 44.5
+  },
+  {
+    "id": 127,
+    "name": "pinsir",
+    "type1": "bug",
+    "type2": null,
+    "color": "brown",
+    "stage": 1,
+    "height": 1.5,
+    "weight": 55
+  },
+  {
+    "id": 128,
+    "name": "tauros",
+    "type1": "normal",
+    "type2": null,
+    "color": "brown",
+    "stage": 1,
+    "height": 1.4,
+    "weight": 88.4
+  },
+  {
+    "id": 129,
+    "name": "magikarp",
+    "type1": "water",
+    "type2": null,
+    "color": "red",
+    "stage": 1,
+    "height": 0.9,
+    "weight": 10
+  },
+  {
+    "id": 130,
+    "name": "gyarados",
+    "type1": "water",
+    "type2": "flying",
+    "color": "blue",
+    "stage": 2,
+    "height": 6.5,
+    "weight": 235
+  },
+  {
+    "id": 131,
+    "name": "lapras",
+    "type1": "water",
+    "type2": "ice",
+    "color": "blue",
+    "stage": 1,
+    "height": 2.5,
+    "weight": 220
+  },
+  {
+    "id": 132,
+    "name": "ditto",
+    "type1": "normal",
+    "type2": null,
+    "color": "purple",
+    "stage": 1,
+    "height": 0.3,
+    "weight": 4
+  },
+  {
+    "id": 133,
+    "name": "eevee",
+    "type1": "normal",
+    "type2": null,
+    "color": "brown",
+    "stage": 1,
+    "height": 0.3,
+    "weight": 6.5
+  },
+  {
+    "id": 134,
+    "name": "vaporeon",
+    "type1": "water",
+    "type2": null,
+    "color": "blue",
+    "stage": 2,
+    "height": 1,
+    "weight": 29
+  },
+  {
+    "id": 135,
+    "name": "jolteon",
+    "type1": "electric",
+    "type2": null,
+    "color": "yellow",
+    "stage": 2,
+    "height": 0.8,
+    "weight": 24.5
+  },
+  {
+    "id": 136,
+    "name": "flareon",
+    "type1": "fire",
+    "type2": null,
+    "color": "red",
+    "stage": 2,
+    "height": 0.9,
+    "weight": 25
+  },
+  {
+    "id": 137,
+    "name": "porygon",
+    "type1": "normal",
+    "type2": null,
+    "color": "pink",
+    "stage": 1,
+    "height": 0.8,
+    "weight": 36.5
+  },
+  {
+    "id": 138,
+    "name": "omanyte",
+    "type1": "rock",
+    "type2": "water",
+    "color": "blue",
+    "stage": 1,
+    "height": 0.4,
+    "weight": 7.5
+  },
+  {
+    "id": 139,
+    "name": "omastar",
+    "type1": "rock",
+    "type2": "water",
+    "color": "blue",
+    "stage": 2,
+    "height": 1,
+    "weight": 35
+  },
+  {
+    "id": 140,
+    "name": "kabuto",
+    "type1": "rock",
+    "type2": "water",
+    "color": "brown",
+    "stage": 1,
+    "height": 0.5,
+    "weight": 11.5
+  },
+  {
+    "id": 141,
+    "name": "kabutops",
+    "type1": "rock",
+    "type2": "water",
+    "color": "brown",
+    "stage": 2,
+    "height": 1.3,
+    "weight": 40.5
+  },
+  {
+    "id": 142,
+    "name": "aerodactyl",
+    "type1": "rock",
+    "type2": "flying",
+    "color": "purple",
+    "stage": 1,
+    "height": 1.8,
+    "weight": 59
+  },
+  {
+    "id": 143,
+    "name": "snorlax",
+    "type1": "normal",
+    "type2": null,
+    "color": "black",
+    "stage": 1,
+    "height": 2.1,
+    "weight": 460
+  },
+  {
+    "id": 144,
+    "name": "articuno",
+    "type1": "ice",
+    "type2": "flying",
+    "color": "blue",
+    "stage": 1,
+    "height": 1.7,
+    "weight": 55.4
+  },
+  {
+    "id": 145,
+    "name": "zapdos",
+    "type1": "electric",
+    "type2": "flying",
+    "color": "yellow",
+    "stage": 1,
+    "height": 1.6,
+    "weight": 52.6
+  },
+  {
+    "id": 146,
+    "name": "moltres",
+    "type1": "fire",
+    "type2": "flying",
+    "color": "yellow",
+    "stage": 1,
+    "height": 2,
+    "weight": 60
+  },
+  {
+    "id": 147,
+    "name": "dratini",
+    "type1": "dragon",
+    "type2": null,
+    "color": "blue",
+    "stage": 1,
+    "height": 1.8,
+    "weight": 3.3
+  },
+  {
+    "id": 148,
+    "name": "dragonair",
+    "type1": "dragon",
+    "type2": null,
+    "color": "blue",
+    "stage": 2,
+    "height": 4,
+    "weight": 16.5
+  },
+  {
+    "id": 149,
+    "name": "dragonite",
+    "type1": "dragon",
+    "type2": "flying",
+    "color": "orange",
+    "stage": 3,
+    "height": 2.2,
+    "weight": 210
+  },
+  {
+    "id": 150,
+    "name": "mewtwo",
+    "type1": "psychic",
+    "type2": null,
+    "color": "purple",
+    "stage": 1,
+    "height": 2,
+    "weight": 122
+  },
+  {
+    "id": 151,
+    "name": "mew",
+    "type1": "psychic",
+    "type2": null,
+    "color": "pink",
+    "stage": 1,
+    "height": 0.4,
+    "weight": 4
+  }
+]

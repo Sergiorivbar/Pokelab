@@ -1,0 +1,16 @@
+node_modules/
+target/
+*.class
+*.jar
+*.war
+.env
+.env.local
+.env.*.local
+.DS_Store
+dist/
+/data/
+
+# Spring Boot local property overrides (for real secrets — keep placeholders, not real keys, in the committed files)
+application-dev.properties.local
+application-prod.properties.local
+application-local.properties
