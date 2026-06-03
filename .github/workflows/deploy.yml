@@ -26,18 +26,18 @@ jobs:
         with:
           node-version: 20
 
-      - name: Install Bun
-        uses: oven-sh/setup-bun@v1
-
       - name: Install dependencies
         working-directory: pokedex-central
-        run: bun install
+        run: npm install
 
       - name: Build
         working-directory: pokedex-central
-        run: bun run build
+        run: npm run build
         env:
           VITE_TMDB_API_KEY: ${{ secrets.VITE_TMDB_API_KEY }}
+
+      - name: Verify dist
+        run: ls -la pokedex-central/dist
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
