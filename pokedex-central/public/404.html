@@ -4,11 +4,8 @@
     <meta charset="utf-8" />
     <title>Pokelab</title>
     <script>
-      // GitHub Pages SPA redirect hack
-      // Stores the path in sessionStorage and redirects to index.html
-      var l = window.location;
-      sessionStorage.redirect = l.pathname + l.search + l.hash;
-      l.replace(l.protocol + "//" + l.hostname + (l.port ? ":" + l.port : "") + l.pathname.split("/").slice(0, 2).join("/") + "/?p=1");
+      // Redirect all 404s to the root so HashRouter handles the routing
+      window.location.replace("/Pokelab/");
     </script>
   </head>
   <body></body>
