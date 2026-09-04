@@ -5,7 +5,10 @@ import { componentTagger } from "lovable-tagger";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
-  base: mode === "production" ? "/Pokelab/" : "/",
+  // GitHub Pages serves this under /Pokelab/, but Vercel serves it from the
+  // domain root — Vercel sets the VERCEL env var during its build, so only
+  // apply the subpath when we're NOT building for Vercel.
+  base: mode === "production" && !process.env.VERCEL ? "/Pokelab/" : "/",
   server: {
     host: "::",
     port: 5173,
